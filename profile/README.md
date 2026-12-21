@@ -1,17 +1,23 @@
 # BrewMDM
 
-BrewMDM is an open-source, self-hosted control plane for the Homebrew installs across your Macs. It
-inventories every formula and cask, detects drift, and rolls updates out on a schedule you choose, from a
-server you run yourself.
+BrewMDM is an open-source MDM for Mac, iPhone and iPad that you run on your own infrastructure.
 
-BrewMDM is pre-release and not yet available to download. Read more at
-[brewmdm.app](https://brewmdm.app/).
+- **Enrol** organisation-owned devices with Automated Device Enrolment, and personal ones with a work account.
+- **Configure** them with profiles and Declarative Device Management, and see what each device reports back.
+- **Update** them by enforcing OS versions to a deadline.
+- **Deliver software**: App Store apps, signed Mac packages and self-service.
+- **Protect** them with recovery key escrow, compliance checks, Lost Mode and remote erase.
+- **Manage Homebrew** on your Macs: inventory, signed policy, staged updates and vulnerability matching.
+
+BrewMDM is pre-release. There is no public self-host download yet. See [brewmdm.app](https://brewmdm.app/) for
+[what it does today](https://brewmdm.app/features/) and what is not ready.
 
 ## Repositories
 
-The code lives in the [`m7kni`](https://github.com/m7kni) organisation. Each repository is linked here once
-it is public.
+The code lives in the [m7kni](https://github.com/m7kni) organisation. Repositories are listed here as they become public.
 
-| Repository | What it holds |
+| Repository | What it is |
 | --- | --- |
-| [`brewmdm-protocol`](https://github.com/m7kni/brewmdm-protocol) | The messages the server and the agents exchange: JSON Schema contracts, test vectors, and Go, Swift and TypeScript bindings. Apache-2.0 |
+| [brewmdm-protocol](https://github.com/m7kni/brewmdm-protocol) | The versioned message contract between the BrewMDM server and its Mac agent |
+
+BrewMDM is made by [M7KNI Ltd](https://m7kni.com/).
