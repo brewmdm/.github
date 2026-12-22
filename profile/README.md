@@ -18,6 +18,11 @@ The code lives in the [m7kni](https://github.com/m7kni) organisation. Repositori
 
 | Repository | What it is |
 | --- | --- |
+| [brewmdm-macos-agent](https://github.com/m7kni/brewmdm-macos-agent) | The Mac agent: Homebrew inventory, signed policy and controlled package changes |
+| [brewmdm-linux-agent](https://github.com/m7kni/brewmdm-linux-agent) | A read-only agent that reports Homebrew packages on Linux |
+| [brewmdm-agent-core](https://github.com/m7kni/brewmdm-agent-core) | The Swift package that both agents share |
 | [brewmdm-protocol](https://github.com/m7kni/brewmdm-protocol) | The versioned message contract between the BrewMDM server and its Mac agent |
+| [brewmdm-signing-service](https://github.com/m7kni/brewmdm-signing-service) | A Cloudflare Worker that signs Apple MDM push certificate requests with your own vendor certificate |
+| [brewmdm-website](https://github.com/m7kni/brewmdm-website) | The source of [brewmdm.app](https://brewmdm.app/) |
 
 BrewMDM is made by [M7KNI Ltd](https://m7kni.com/).
