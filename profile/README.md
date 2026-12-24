@@ -18,6 +18,7 @@ The code lives in the [m7kni](https://github.com/m7kni) organisation. Repositori
 
 | Repository | What it is |
 | --- | --- |
+| [brewmdm-control-plane](https://github.com/m7kni/brewmdm-control-plane) | The BrewMDM server and web console: Apple device management and Homebrew management |
 | [brewmdm-macos-agent](https://github.com/m7kni/brewmdm-macos-agent) | The Mac agent: Homebrew inventory, signed policy and controlled package changes |
 | [brewmdm-linux-agent](https://github.com/m7kni/brewmdm-linux-agent) | A read-only agent that reports Homebrew packages on Linux |
 | [brewmdm-agent-core](https://github.com/m7kni/brewmdm-agent-core) | The Swift package that both agents share |
